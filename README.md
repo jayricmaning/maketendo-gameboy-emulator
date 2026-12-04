@@ -1,6 +1,6 @@
 # Maketendo Game Boy (DMG) Emulator
 
-A cross-platform, cycle-accurate Game Boy (DMG-01) processor emulators written in 100% pure Rust. It runs as a native desktop application on Windows and as a standalone `.apk` on Android with a classic retro handheld touch interface.
+A cross-platform, cycle-accurate Game Boy (DMG-01). Processor emulators written in 100% pure Rust. It runs as a native desktop application on Windows and as a standalone `.apk` on Android with a classic retro handheld touch interface.
 
 > ⚠️ **Disclaimer:** This was built as a fun weekend project! I do not plan to update(might) , maintain, or continue developing it. It is provided completely "as is". It's fully open-source. Feel free to fork it, modify it, learn from it, and enjoy it!
 
