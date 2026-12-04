@@ -28,10 +28,13 @@ A cross-platform, cycle-accurate Game Boy (DMG-01). Processor emulators written 
 - **Load State**: `F9`
 
 *To load a game, simply drag and drop a `.gb` ROM file onto the emulator window.*
+*Save state and load state using emulator*
 
 ### Android
 - **Touch Controls**: Use the on-screen D-Pad and A/B buttons (supports multi-touch for running and jumping simultaneously).
 - **Menu**: Tap the `≡ MENU` button (or tap the screen when idle) to open the ROM picker, access recent games, save/load states, or mute audio.
+
+*Built-in game saves aren't available. Save stste and load state using emulator*
 
 ## Building from Source
 
