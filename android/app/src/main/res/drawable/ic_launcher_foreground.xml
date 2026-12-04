@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Bezel -->
+    <path
+        android:fillColor="#575965"
+        android:pathData="M28,22h52v34h-52z" />
+    <!-- Olive LCD -->
+    <path
+        android:fillColor="#9BBC0F"
+        android:pathData="M35,27h38v24h-38z" />
+    <!-- Red LED -->
+    <path
+        android:fillColor="#FF2A2A"
+        android:pathData="M30,37h3v3h-3z" />
+    <!-- D-Pad -->
+    <path
+        android:fillColor="#222428"
+        android:pathData="M34,64h6v18h-6zM28,70h18v6h-18z" />
+    <!-- B & A Buttons -->
+    <path
+        android:fillColor="#8E1B54"
+        android:pathData="M62,73a5,5 0 1,0 10,0a5,5 0 1,0 -10,0zM73,67a5,5 0 1,0 10,0a5,5 0 1,0 -10,0z" />
+</vector>

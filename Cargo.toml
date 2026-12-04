@@ -1,0 +1,37 @@
+[package]
+name = "gameboy-dmg-emulator"
+version = "0.1.0"
+edition = "2021"
+default-run = "gameboy-dmg-emulator"
+
+[lib]
+name = "dmg_core"
+crate-type = ["rlib", "cdylib"]
+
+[[bin]]
+name = "gameboy-dmg-emulator"
+path = "src/main.rs"
+required-features = ["desktop"]
+
+[features]
+default = ["desktop"]
+desktop = ["dep:cpal", "dep:ringbuf", "dep:softbuffer", "dep:winit"]
+android = ["dep:jni"]
+
+[dependencies]
+cpal = { version = "0.15", optional = true }
+jni = { version = "0.21", optional = true }
+postcard = { version = "1.0", features = ["alloc"] }
+ringbuf = { version = "0.4", optional = true }
+serde = { version = "1.0", features = ["derive"] }
+softbuffer = { version = "0.4", optional = true }
+winit = { version = "0.30", optional = true }
+
+[dev-dependencies]
+png = "0.17"
+serde_json = "1.0"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+strip = "symbols"
