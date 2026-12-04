@@ -28,6 +28,7 @@ A cross-platform, cycle-accurate Game Boy (DMG-01). Processor emulators written 
 - **Load State**: `F9`
 
 *To load a game, simply drag and drop a `.gb` ROM file onto the emulator window.*
+
 *Save state and load state using emulator*
 
 ### Android
