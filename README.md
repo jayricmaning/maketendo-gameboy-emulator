@@ -2,7 +2,7 @@
 
 A cross-platform, cycle-accurate Game Boy (DMG-01) emulator written in 100% pure Rust. It runs as a native desktop application on Windows and as a standalone `.apk` on Android with a classic retro handheld touch interface.
 
-> ⚠️ **Disclaimer:** This was built as a fun weekend project! I do not plan to update, maintain, or continue developing it. It is provided completely "as is". It's fully open-source. Feel free to fork it, modify it, learn from it, and enjoy it!
+> ⚠️ **Disclaimer:** This was built as a fun weekend project! I do not plan to update(might) , maintain, or continue developing it. It is provided completely "as is". It's fully open-source. Feel free to fork it, modify it, learn from it, and enjoy it!
 
 ## Features
 
@@ -11,6 +11,10 @@ A cross-platform, cycle-accurate Game Boy (DMG-01) emulator written in 100% pure
 - **Save States**: Instantly save and resume your progress.
 - **Android App**: A fully native Android `.apk` featuring a hardware-accelerated "Maketendo" retro shell, multi-touch tactile controls, haptic feedback, and an integrated ROM file picker.
 - **Deeply Modular**: The codebase is designed with clean boundaries (`bus`, `cpu`, `ppu`, `apu`, `timer`, `cartridge`, `joypad`), making it easy to read and test in isolation.
+
+## Pre-compiled downloads
+
+* Prebuilt binaries are available on the [**Releases Page**](https://github.com) for Windows (`gameboy-dmg-emulator.exe`) and Android (`gameboy-dmg-emulator.apk`).
 
 ## Controls
 
